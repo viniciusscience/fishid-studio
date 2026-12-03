@@ -1,8 +1,15 @@
+> [!WARNING]
+> **📦 Archived Repository** — This repository has been archived and is now **read-only**. It is no longer accepting new updates, issues, or pull requests, though all code, documentation, history, and releases remain available for reference and forking.
+
 <p align="center">
   <img src="docs/fishid_aquarium_banner.gif" alt="FishID Studio — Animated Marine Species Aquarium" width="100%"/>
 </p>
 
 <h1 align="center">🐟 FishID Studio</h1>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Archived-D97706?style=for-the-badge" alt="Status: Archived"/>
+</p>
 
 <p align="center">
   🇧🇷 <a href="README.md">Português</a> &nbsp;·&nbsp; 🇺🇸 <strong>English</strong>
